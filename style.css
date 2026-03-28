@@ -1,0 +1,324 @@
+/* Configuración General */
+body {
+    background-color: #d1d1d1; /* Gris plano */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* Título enmarcado en verde */
+.titulo-contenedor {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.titulo-contenedor h1 {
+    border: 3px solid #2e7d32; /* Verde fuerte */
+    padding: 10px 40px;
+    color: #2e7d32;
+    background-color: white;
+}
+
+/* Barra de navegación verde tenue */
+.navbar {
+    background-color: #e8f5e9; /* Verde muy tenue */
+    border-bottom: 1px solid #c8e6c9;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 15px;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #2e7d32;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Espacio grande para imagen */
+.espacio-imagen {
+    width: 90%;
+    height: 350px;
+    background-color: #b0bec5; /* Gris azulado para el placeholder */
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #999;
+}
+
+/* Lógica de visualización (Interacción) */
+.seccion-interactiva {
+    display: none; /* Oculto por defecto */
+    padding: 20px;
+    background: white;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Cuando el ID es llamado por el menú, se muestra */
+.seccion-interactiva:target {
+    display: block;
+}
+
+.flor-item {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* --- Estilos actualizados para la sección de contactos --- */
+
+#contacto {
+    padding: 40px 0;
+    background-color: #f0f0f0; /* Gris muy claro para separar del fondo */
+}
+
+.marco-contacto {
+    background-color: #e1f5fe; /* Azul claro frío */
+    border: 2px solid #81d4fa; /* Borde azul un poco más fuerte */
+    width: 60%;                /* No ocupa toda la pantalla, se ve como un cuadro */
+    margin: 0 auto;            /* Centra el cuadro */
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;       /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Contenedor principal de las dos redes */
+.info-redes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;                 /* Espacio entre WSP e IG */
+    margin-top: 20px;
+    flex-wrap: wrap;           /* Permite que se acomoden si la pantalla es chica */
+}
+
+/* Contenedor individual de cada red (Logo + Texto) */
+.contacto-item {
+    display: flex;             /* Alinea el logo y el texto horizontalmente */
+    align-items: center;      /* Centra verticalmente el logo con el texto */
+    gap: 10px;                 /* Espacio pequeño entre el logo y el texto */
+}
+
+/* El recuadro pequeño para el logo */
+.marco-logo {
+    width: 40px;               /* Tamaño pequeño y fijo */
+    height: 40px;              /* Hace el cuadro simétrico */
+    background-color: white;   /* Fondo blanco para que resalte el logo */
+    border: 1px solid #81d4fa; /* Borde sutil a juego con el marco grande */
+    border-radius: 8px;        /* Bordes suavemente redondeados */
+    display: flex;             /* Flexbox para centrar la imagen adentro */
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;          /* Corta si la imagen es más grande */
+}
+
+/* Estilo de la imagen dentro del recuadro */
+.marco-logo img {
+    max-width: 80%;            /* No ocupa todo el cuadro blanco, deja aire */
+    max-height: 80%;           /* No ocupa todo el cuadro blanco, deja aire */
+    object-fit: contain;       /* Asegura que el logo se vea completo sin recortes */
+}
+
+/* Estilo del texto (Número o Usuario) */
+.contacto-item p {
+    font-size: 1.1rem;
+    color: #0277bd;            /* Texto en azul oscuro para buen contraste */
+    margin: 0;                 /* Quita márgenes por defecto para alinear bien */
+    font-weight: bold;         /* Mantenemos el texto en negrita */
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 20px;
+}
+
+/* --- Nuevo estilo para la imagen principal y su centrado --- */
+
+/* Reemplaza cualquier regla anterior de .espacio-imagen con esta */
+.espacio-imagen {
+    width: 100%;             /* Ocupa todo el ancho disponible de la pantalla */
+    height: 450px;           /* Le definimos una altura fija pero generosa */
+    overflow: hidden;         /* Corta lo que sobre si la imagen es muy grande */
+    margin: 20px 0;          /* Agrega un espacio de 20px arriba y abajo */
+
+    /* USAMOS FLEXBOX PARA CENTRAR LA IMAGEN (Criterio 1.1.3 "Excelente") */
+    display: flex;            /* Activamos el modelo de cajas Flex */
+    justify-content: center; /* Centrado horizontal (como una pinza que agarra el centro) */
+    align-items: center;     /* Centrado vertical (como una pinza que agarra el centro) */
+}
+
+/* Esta es una regla nueva para la imagen misma dentro del contenedor */
+.imagen-principal {
+    min-width: 100%;          /* Asegura que la imagen sea al menos tan ancha como el contenedor */
+    min-height: 100%;         /* Asegura que la imagen sea al menos tan alta como el contenedor */
+
+    object-fit: cover;
+
+    /* object-position: center; asegura que el recorte se haga desde el centro de la foto */
+    object-position: center;
+}
+
+/* */
+.seccion-interactiva {
+    display: none; 
+}
+.seccion-interactiva:target {
+    display: block;
+}
+
+
+/* Diseño de la lista catálogo */
+.lista-catalogo {
+    display: flex;
+    flex-direction: column; /* Alinea los items hacia abajo */
+    gap: 30px;              /* Espacio entre cada flor */
+    padding: 20px;
+}
+
+/* Cada fila de flor */
+.item-flor {
+    display: flex;          /* Alinea foto e info de forma horizontal */
+    align-items: flex-start;
+    background-color: #f9f9f9; /* Un gris muy suave para resaltar cada item */
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    gap: 20px;
+}
+
+/* El marco cuadrado para la foto */
+.marco-foto {
+    flex: 0 0 150px;       /* No permite que el cuadro se achique, base de 150px */
+    height: 150px;         /* Altura fija para hacerlo cuadrado */
+    background-color: #eee; /* Color de fondo mientras no hay fotos */
+    border: 2px solid #2e7d32; /* Marco verde */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.marco-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* Mantiene la proporción de la futura foto */
+}
+
+/* Estilo del texto de la flor */
+.info-flor h3 {
+    margin-top: 0;
+    color: #2e7d32;        /* Verde para los nombres */
+}
+
+.info-flor p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 8px 0;
+}
+
+
+/* Menu sobre nosotros*/
+/* Contenedor del botón */
+.menu-nosotros {
+    position: relative; /* Necesario para que el texto flote respecto al botón */
+}
+
+/* La caja de texto (Oculta por defecto) */
+.desplegable-nosotros {
+    position: absolute;
+    top: 100%; /* Aparece justo debajo del menú */
+    left: 0;
+    width: 400px; /* Ancho de la cajita de información */
+    background-color: white;
+    border: 2px solid #2e7d32;
+    padding: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 100; /* Asegura que flote sobre la imagen principal */
+    
+    /* Efecto de desaparición */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease; /* Animación suave */
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* INTERACTIVIDAD: Cuando el mouse está encima del LI, muestra el DIV */
+.menu-nosotros:hover .desplegable-nosotros {
+    opacity: 1;
+    visibility: visible;
+    top: 110%; /* Baja un poquito al aparecer */
+}
+
+/* Ajustes de texto dentro del flotante */
+.desplegable-nosotros p {
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+
+/* Menu de pedido*/
+.contenedor-pedido {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--verde-frio, #a3d9cf);
+}
+
+#form-flores {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#form-flores label {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+#form-flores select, #form-flores input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.pantalla-total {
+    background-color: #e1f5fe; /* Azul claro */
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0277bd;
+}
+
+.btn-cotizar {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-cotizar:hover {
+    background-color: #1b5e20;
+}
